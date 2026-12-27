@@ -1,0 +1,60 @@
+{
+ "vocab_size": 2756,
+ "min_pat_freq": 1,
+ "min_func_freq": 1,
+ "ranges": {
+  "SPECIAL": {
+   "start": 0,
+   "end": 4,
+   "count": 4
+  },
+  "WS": {
+   "start": 4,
+   "end": 6,
+   "count": 2
+  },
+  "ALPHA": {
+   "start": 6,
+   "end": 42,
+   "count": 36
+  },
+  "ROOT": {
+   "start": 42,
+   "end": 1693,
+   "count": 1651
+  },
+  "PREF": {
+   "start": 1693,
+   "end": 1704,
+   "count": 11
+  },
+  "SUFF": {
+   "start": 1704,
+   "end": 1733,
+   "count": 29
+  },
+  "FUNC": {
+   "start": 1733,
+   "end": 1939,
+   "count": 206
+  },
+  "PAT": {
+   "start": 1939,
+   "end": 2756,
+   "count": 817
+  }
+ },
+ "lexicon_words": 14843,
+ "alignment": {
+  "total_verses": 6236,
+  "uthmani_raw_verse_matches": 6120,
+  "uthmani_nowaqf_verse_matches": 6120,
+  "uthmani_aligned_word_identity": 76323,
+  "uthmani_aligned_word_total": 76641,
+  "simple_1to1_aligned": 77058,
+  "simple_1to1_split_ok": 76713,
+  "simple_1to1_split_fail": 345,
+  "simple_2to1_aligned": 371,
+  "simple_1to2_aligned": 0
+ }
+}
